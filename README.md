@@ -24,6 +24,10 @@ This project is a personal portfolio website developed using HTML, CSS, JavaScri
 - **Footer** – Shows my name, portfolio identity, and copyright statement.
 - **Dynamic JSON Rendering** – Loads and displays portfolio information using JavaScript's `fetch()` method.
 - **Responsive Design** – Adjusts the website layout for different screen sizes.
+- **Dark/Light Mode Toggle** – Allows users to switch between light and dark themes.
+- **Back to Top Button** – Allows users to quickly return to the top of the page.
+- **Active Navigation Highlight** – Highlights the navigation link based on the section currently being viewed.
+- **Scroll Reveal Animation** – Adds smooth animations when sections and cards appear while scrolling.
 
 ## Repository Link
 https://github.com/andreamarxcago-ai/cago-andrea-portfolio

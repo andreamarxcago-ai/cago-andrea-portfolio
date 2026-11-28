@@ -20,6 +20,7 @@ async function loadPortfolio() {
         displayEducation(data.education);
         displayContact(data.contact);
         displayFooter(data.footer);
+        initializeScrollReveal();
 
     } catch (error) {
         console.error("Error loading portfolio:", error);
@@ -196,4 +197,98 @@ function displayFooter(footer) {
             <p>${footer.copyright}</p>
         </div>
     `;
+}
+
+// 10. Dark / Light Mode Toggle
+const themeToggle = document.getElementById("theme-toggle");
+
+themeToggle.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        themeToggle.textContent = "Light Mode";
+    } else {
+        themeToggle.textContent = "Dark Mode";
+    }
+});
+
+// 11. Back to Top Button
+const backToTop = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+// 12. Active Navigation Highlight
+const sections = document.querySelectorAll("main section");
+const navLinks = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", function () {
+    let currentSection = "";
+
+    // Check if the user reached the bottom of the page
+    const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 10;
+
+    if (atBottom) {
+        currentSection = "contact";
+    } else {
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 150;
+            const sectionHeight = section.offsetHeight;
+
+            if (
+                window.scrollY >= sectionTop &&
+                window.scrollY < sectionTop + sectionHeight
+            ) {
+                currentSection = section.getAttribute("id");
+            }
+        });
+    }
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + currentSection) {
+            link.classList.add("active");
+        }
+    });
+});
+
+// 13. Scroll Reveal Animation
+function initializeScrollReveal() {
+    const revealElements = document.querySelectorAll(
+        ".section h2, .about-content, .interest-card, .skill-card, .project-card, .education-card, .contact-content"
+    );
+
+    revealElements.forEach(element => {
+        element.classList.add("reveal");
+    });
+
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(element => {
+        revealObserver.observe(element);
+    });
 }
