@@ -2,6 +2,10 @@
 document.addEventListener("DOMContentLoaded", loadPortfolio);
 
 async function loadPortfolio() {
+    const heroContent = document.getElementById("hero-content");
+
+    heroContent.innerHTML = "<p>Loading portfolio...</p>";
+
     try {
         const response = await fetch("data/portfolio.json");
 
@@ -237,7 +241,6 @@ const navLinks = document.querySelectorAll(".nav-links a");
 window.addEventListener("scroll", function () {
     let currentSection = "";
 
-    // Check if the user reached the bottom of the page
     const atBottom =
         window.innerHeight + window.scrollY >=
         document.documentElement.scrollHeight - 10;
