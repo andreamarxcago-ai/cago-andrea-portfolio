@@ -1,0 +1,126 @@
+
+{
+  "personalInfo": {
+    "fullName": "Andrea Marx C. Cago",
+    "firstName": "Andrea",
+    "profileImage": "images/profile.jpg",
+    "role": "Aspiring Front-End Developer / Web Designer",
+    "tagline": "Creating simple, meaningful, and user-friendly digital experiences.",
+    "ctaText": "Explore My Projects",
+    "ctaLink": "#projects",
+    "about": "I am a 3rd-year BSIT student at Caraga State University-Main Campus with an interest in web development and UI/UX design. I enjoy learning new technologies and creating simple yet meaningful digital experiences. I am continuously improving my technical and communication skills as I prepare for my future career in the IT industry.",
+    "careerGoal": "My goal is to become a Front-End Developer or Web Designer and create websites that are functional, accessible, and visually appealing."
+  },
+  "interests": [
+    {
+      "name": "Listening to Music",
+      "description": "I enjoy listening to music during my free time."
+    },
+    {
+      "name": "Watching Korean Dramas",
+      "description": "I like watching Korean dramas for entertainment."
+    },
+    {
+      "name": "Playing Online Games",
+      "description": "I enjoy playing online games during my leisure time."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript (Basic)"
+      ]
+    },
+    {
+      "category": "Design and UI/UX",
+      "items": [
+        "Canva",
+        "Figma",
+        "Basic UI Design"
+      ]
+    },
+    {
+      "category": "Personal and Professional Skills",
+      "items": [
+        "Problem Solving",
+        "Adaptability",
+        "Teamwork",
+        "Time Management",
+        "Active Listening"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Daily Planner",
+      "description": "A website that helps users organize their daily tasks and activities, allowing them to plan and manage their time effectively.",
+      "image": "images/project1.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": ""
+    },
+    {
+      "title": "EconoTrack",
+      "description": "A Web-Based Business Permit and Local Business Registration Recording and Reporting System for the Local Government Units of Butuan City",
+      "image": "images/project2.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/chin-cyber06/EconoTrack"
+    },
+    {
+      "title": "Lost and Found System",
+      "description": "A Web-Based Application designed to help users report and manage lost and found items in a more organized and efficient way.",
+      "image": "images/project3.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/chin-cyber06/Lost-and-Found-System"
+    }
+  ],
+  "education": [
+    {
+      "level": "College",
+      "program": "Bachelor of Science in Information Technology",
+      "institution": "Caraga State University-Main Campus",
+      "location": "Ampayon, Butuan City, Agusan del Norte",
+      "dates": "2024-Present",
+      "description": "Currently pursuing a degree in Information Technology while developing knowledge and skills in programming, web development, and other areas of technology."
+    },
+    {
+      "level": "Senior High School",
+      "program": "Accountancy, Business, and Management (ABM)",
+      "institution": "Agusan National High School",
+      "location": "A.D. Curato Street, Butuan City, Agusan del Norte",
+      "dates": "2022-2024",
+      "description": "Completed Senior High School under the Accountancy, Business, and Management strand."
+    }
+  ],
+  "contact": {
+    "email": "andreamarx.cago@carsu.edu.ph",
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/andreamarx.cabahug"
+      },
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/andreamarxcago-ai"
+      }
+    ]
+  },
+  "footer": {
+    "siteName": "Andrea Marx C. Cago | Personal Portfolio",
+    "copyright": "© 2026. All Rights Reserved."
+  }
+}
